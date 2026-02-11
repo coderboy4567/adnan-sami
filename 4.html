@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form style="padding: 2rem">
+        Enter the first number: <input type="text" id="fno"/>
+        <br/><br/>
+        Enter the  second number:<input type="text" id="sno"/>
+        <br/><br/>
+        <button onclick="sum();">sum</button>
+    </form>
+    <script>
+        function sum(){
+           // alert('working');
+           let a = document.getElementById('fno').value;
+           let b = document.getElementById('sno').value;
+
+           let c = parseInt(a) + parseInt(b);
+
+           alert ("sum is " + c);
+        }
+    </script>
+</body>
+</html>

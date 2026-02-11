@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #acb6e5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 20px 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        input {
+            width: 220px;
+            height: 35px;
+            margin: 6px 0;
+            font-size: 16px;
+            padding: 5px 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 8px 14px;
+            margin: 5px 4px;
+            font-size: 14px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .sum { background: #28a745; }        /* green */
+        .diff { background: #dc3545; }       /* red */
+        .mul { background: #007bff; }        /* blue */
+        .div { background: #fd7e14; }        /* orange */
+
+        button:hover {
+            opacity: 0.85;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="box">
+
+        <b>First Number</b><br>
+        <input type="text" id="fno">
+        <br><br>
+
+        <b>Second Number</b><br>
+        <input type="text" id="sno">
+        <br><br>
+
+        <button class="sum" onclick="sum()">Sum</button>
+        <button class="diff" onclick="difference()">Difference</button>
+        <button class="mul" onclick="multiply()">Multiply</button>
+        <button class="div" onclick="divide()">Divide</button>
+
+    </div>
+
+    <script>
+        function sum() {
+            let fno = document.getElementById("fno").value;
+            let sno = document.getElementById("sno").value;
+            alert("Sum = " + (parseInt(fno) + parseInt(sno)));
+        }
+
+        function difference() {
+            let fno = document.getElementById("fno").value;
+            let sno = document.getElementById("sno").value;
+            alert("Difference = " + (parseInt(fno) - parseInt(sno)));
+        }
+
+        function multiply() {
+            let fno = document.getElementById("fno").value;
+            let sno = document.getElementById("sno").value;
+            alert("Multiply = " + (parseInt(fno) * parseInt(sno)));
+        }
+
+        function divide() {
+            let fno = document.getElementById("fno").value;
+            let sno = document.getElementById("sno").value;
+
+            if (parseInt(sno) == 0) {
+                alert("Cannot divide by zero");
+            } else {
+                alert("Divide = " + (parseInt(fno) / parseInt(sno)));
+            }
+        }
+    </script>
+
+</body>
+</html>

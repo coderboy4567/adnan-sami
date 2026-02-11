@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdnanCoder</title>
+</head>
+<body>
+
+    First Num <input type="text" id="fno">
+    <br/><br/>
+    Second Num <input type="text" id="sno">
+    <br/><br/>
+
+    <button onclick="sum();">Sum</button>
+    &nbsp;&nbsp;
+    <button onclick="difference();">Difference</button>
+    &nbsp;&nbsp;
+    <button onclick="multiply();">multiply</button>
+    &nbsp;&nbsp;
+    <button onclick="divide();">divide</button>
+    &nbsp;&nbsp;
+    <script>
+        function sum() {
+            let fno = document.getElementById("fno").value;
+            let sno = document.getElementById("sno").value;
+
+            let summation = parseInt(fno) + parseInt(sno);
+            alert("Sum Is " + summation);
+        }
+
+        function difference() {
+            let fno = document.getElementById("fno").value;
+            let sno = document.getElementById("sno").value;
+
+            let diff = parseInt(fno) - parseInt(sno);
+            alert("Difference Is " + diff);
+        }
+         function multiply() {
+            let fno = document.getElementById("fno").value;
+            let sno = document.getElementById("sno").value;
+
+            let multipl = parseInt(fno) * parseInt(sno);
+            alert("multiply Is " + multipl);
+        }
+        function divide() {
+            let fno = document.getElementById("fno").value;
+            let sno = document.getElementById("sno").value;
+
+            let div = parseInt(fno) / parseInt(sno);
+            alert("divide Is " + div);
+        }
+    </script>
+
+</body>
+</html>
